@@ -1,0 +1,92 @@
+/* Variables definitions */
+:root {
+  /* Color Palette - Premium Editorial Luxury Black & White Theme */
+  --color-primary: #FFFFFF;           /* General Text Primary */
+  --color-secondary: #050505;         /* Secondary Background */
+  
+  --color-surface: #000000;           /* Primary background: pure black */
+  --color-surface-card: #111111;      /* Card background: premium dark macOS panel */
+  --color-surface-card-hover: #161616;
+  --color-surface-dark: #0A0A0A;      /* Section background */
+  
+  --color-accent: #FFFFFF;            /* Pure white accent */
+  --color-accent-rgb: 255, 255, 255;
+  --color-accent-hover: #E5E7EB;
+  
+  --color-text: #FFFFFF;              /* Primary text: pure white */
+  --color-text-light: #FFFFFF;
+  --color-text-muted: #9A9A9A;        /* Muted gray text */
+  --color-text-muted-light: #D4D4D4;  /* Secondary white text */
+  
+  --color-border: rgba(255, 255, 255, 0.08); /* Thin borders */
+  --color-border-dark: rgba(255, 255, 255, 0.08);
+  --color-success: #FFFFFF;           /* Monochromatic success marker */
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Geist Mono', monospace;
+  
+  /* Font Sizes */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+  --text-4xl: 2.25rem;    /* 36px */
+  --text-5xl: 3.125rem;   /* 50px */
+  --text-6xl: 3.875rem;   /* 62px */
+  --text-7xl: 4.5rem;     /* 72px */
+  --text-8xl: 5.5rem;     /* 88px */
+
+  /* Font Weights */
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+
+  /* Line Heights */
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  /* Spacing Scale - Significantly Increased for Whitespace Breathing */
+  --spacing-xxs: 0.35rem;
+  --spacing-xs: 0.625rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2.25rem;
+  --spacing-xl: 3.5rem;
+  --spacing-2xl: 5rem;
+  --spacing-3xl: 7.5rem;
+  --spacing-4xl: 9.5rem;
+  --spacing-5xl: 12rem;
+  --spacing-6xl: 16rem;
+
+  /* Borders & Shadows - Soft and Subtle macOS feel */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-premium: none;
+  
+  /* Calm, Subtle Transitions (Reduced speed, linear eases) */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-spring: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  
+  /* Layout Constraints */
+  --max-width-content: 1200px;
+  --max-width-narrow: 800px;
+  --header-height: 80px;
+}
